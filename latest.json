@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "apk": "BacklogQuest-1.5.1.apk",
-  "notes": "• Achievement names on the cards now follow the app language\n\nNew in 1.5:\n• The app checks for updates by itself (Settings → Version)\n• Playtime and \"last played\" for every game\n• Statistics page\n• Search and sort achievements, filter by notes\n• Home screen widget\n• Backup and restore your list\n• Pull the list down to refresh",
-  "notesDe": "• Erfolgsnamen auf den Karten folgen jetzt der Sprache der App\n\nNeu in 1.5:\n• Die App sucht selbst nach Updates (Einstellungen → Version)\n• Spielzeit und „zuletzt gespielt“ bei jedem Spiel\n• Statistiken-Seite\n• Erfolge suchen, sortieren und nach Notizen filtern\n• Widget für den Startbildschirm\n• Sicherung deiner Liste speichern und einlesen\n• Liste nach unten ziehen zum Aktualisieren"
+  "version": "1.5.2",
+  "apk": "BacklogQuest-1.5.2.apk",
+  "notes": "• Layout fixes for large font sizes: filters can be swiped, backup buttons no longer wrap\n• German: the main screen is now called \"Backlog\"\n\nNew in 1.5.1:\n• Achievement names on the cards follow the app language\n\nNew in 1.5:\n• The app checks for updates by itself (Settings → Version)\n• Playtime and \"last played\" for every game\n• Statistics page\n• Search and sort achievements, filter by notes\n• Home screen widget\n• Backup and restore your list\n• Pull the list down to refresh",
+  "notesDe": "• Bessere Darstellung bei großer Schrift: Filter lassen sich wischen, die Sicherungs-Knöpfe brechen nicht mehr um\n• Das Hauptmenü heißt jetzt „Backlog“\n\nNeu in 1.5.1:\n• Erfolgsnamen auf den Karten folgen der Sprache der App\n\nNeu in 1.5:\n• Die App sucht selbst nach Updates (Einstellungen → Version)\n• Spielzeit und „zuletzt gespielt“ bei jedem Spiel\n• Statistiken-Seite\n• Erfolge suchen, sortieren und nach Notizen filtern\n• Widget für den Startbildschirm\n• Sicherung deiner Liste speichern und einlesen\n• Liste nach unten ziehen zum Aktualisieren"
 }
