@@ -1,0 +1,6 @@
+{
+  "version": "1.5",
+  "apk": "BacklogQuest-1.5.apk",
+  "notes": "• The app now checks for updates by itself (Settings → Version)\n• Playtime and \"last played\" for every game\n• Statistics page (📊)\n• Search and sort achievements, filter by notes\n• Home screen widget\n• Backup and restore your list",
+  "notesDe": "• Die App sucht jetzt selbst nach Updates (Einstellungen → Version)\n• Spielzeit und „zuletzt gespielt“ bei jedem Spiel\n• Statistik-Seite (📊)\n• Erfolge suchen, sortieren und nach Notizen filtern\n• Widget für den Startbildschirm\n• Sicherung deiner Liste speichern und einlesen"
+}
