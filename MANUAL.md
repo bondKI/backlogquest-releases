@@ -30,6 +30,7 @@ Entfernst du ein Spiel, zu dem du Notizen, Links oder einen Status eingetragen h
 Der Startbildschirm zeigt deine Spiele als Karten: Platz, Bild, Status, Spielzeit, Erfolgsfortschritt und den Erfolg, der als Nächstes dran ist.
 
 - **Reihenfolge ändern:** Karte lange gedrückt halten und ziehen – oder sofort am Griff ≡ rechts ziehen.
+- **Spiel entfernen:** Karte nach links wischen und „Entfernen“ bestätigen. „Abbrechen“ lässt das Spiel in der Liste. Notizen und Links bleiben gespeichert und sind wieder da, wenn du das Spiel erneut hinzufügst. (Alternativ in den Spieldetails oben auf „Entfernen“ tippen.)
 - **Filter:** Aktiv, Abgeschlossen oder Alle. Abgeschlossen sind Spiele mit dem Status „Durchgespielt“ oder „100 %“.
 - **Aktualisieren:** Liste nach unten ziehen. Die App lädt Spielzeit und Erfolge neu von Steam. Ohne Zutun passiert das automatisch, wenn die Daten älter als 6 Stunden sind.
 - Ein Tipp auf eine Karte öffnet die Spieldetails.
@@ -116,6 +117,7 @@ If you remove a game you added notes, links or a status to, that information is 
 The start screen shows your games as cards: position, image, status, playtime, achievement progress and the achievement that's up next.
 
 - **Change the order:** long-press a card and drag it – or drag the ≡ handle on the right right away.
+- **Remove a game:** swipe a card to the left and confirm with “Remove”. “Cancel” keeps the game in the list. Your notes and links are kept and come back if you add the game again. (You can also tap “Remove” at the top of the game details.)
 - **Filters:** Active, Completed or All. Completed means the status “Finished” or “100%”.
 - **Refresh:** pull the list down. The app reloads playtime and achievements from Steam. It also happens automatically when the data is older than 6 hours.
 - Tap a card to open the game details.
